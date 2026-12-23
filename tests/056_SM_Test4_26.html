@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test LS 4: RCD im TT-System – Schadensfall Vereinsheim · BS1 Bayreuth</title>
+<script src="../assets/frei.js"></script><link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Schadensakte</a><span>Schadensfall Vereinsheim · IET LF 5 · Test 4</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · ENERGIE- UND GEBÄUDETECHNIK</strong><span>Test 4</span></div>
+<h1>Test LS 4: RCD im TT-System</h1>
+<p class="intro">Mach den Test erst nach dem Arbeitsblatt. Beantworte alle Fragen und klicke auf „Prüfen“. Du bekommst sofort eine Rückmeldung mit Erklärung. Ab 80 % ist der Test bestanden. Du kannst ihn beliebig oft wiederholen.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Vorname (für den Ergebnisnachweis): <input id="name" autocomplete="given-name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 5 · Schutz durch Abschaltung · Test 4 · zu LS 4</span><span>056_SM_Test4_26</span></footer>
+</main>
+<script>window.TEST={"id": "056_SM_Test4_26", "ls": 4, "kurz": "Test 4", "weg": false, "fragen": [{"t": "sc", "k": "IA2", "q": "Hinter einem RCD mit 30 mA fließen 8,000 A im L und 7,982 A im N zurück. Was passiert?", "o": ["Er kann auslösen, muss aber nicht.", "Er löst sicher nicht aus.", "Er muss auslösen.", "Nur der LS-Schalter löst aus."], "a": 0, "e": "Differenz 18 mA. Zwischen 15 und 30 mA darf er auslösen, erst ab 30 mA muss er."}, {"t": "sc", "k": "IA2", "q": "Bei welchem Fehler löst ein RCD <b>nicht</b> aus?", "o": ["Kurzschluss zwischen L und N", "Körperschluss mit intaktem PE", "Berührung des L durch einen geerdeten Menschen", "feuchte Isolierung zwischen L und PE mit 50 mA"], "a": 0, "e": "Hin- und Rückstrom sind gleich. Dafür braucht es den LS-Schalter."}, {"t": "num", "k": "IA3", "q": "R<sub>A</sub> = 65 Ω, RCD mit 300 mA. Welche Spannung ergibt R<sub>A</sub> · I<sub>ΔN</sub>?", "u": "V · 1 Nachkommastelle", "a": 19.5, "tol": 0.1, "e": "65 Ω · 0,3 A = 19,5 V, das ist kleiner als 50 V."}, {"t": "num", "k": "IA3", "q": "Wie groß darf R<sub>A</sub> bei einem RCD mit 10 mA höchstens sein?", "u": "Ω · ganze Zahl", "a": 5000, "tol": 1.0, "e": "50 V / 0,01 A = 5000 Ω"}, {"t": "mc", "k": "IA2", "q": "Wo sind höchstens 30 mA vorgeschrieben?", "o": ["bei Steckdosen bis 32 A", "bei Stromkreisen bis 32 A für bewegliche Geräte im Freien", "vor jedem Hausanschluss", "beim selektiven RCD am Anfang des Verteilers"], "a": [0, 1], "e": "30 mA schützen Menschen bei direkter Berührung zusätzlich."}, {"t": "sc", "k": "IA3", "q": "Zwei RCDs sitzen hintereinander. Bei einem Fehler soll nur der hintere mit 30 mA auslösen. Welcher passt davor?", "o": ["300 mA mit Kennzeichen S", "30 mA unverzögert", "30 mA mit Prüftaste", "10 mA unverzögert"], "a": 0, "e": "Es braucht beides: Zeitverzögerung (S) und mindestens den dreifachen Bemessungsfehlerstrom."}, {"t": "sc", "k": "IB3", "q": "Die Prüftaste löst den RCD aus. Was weißt du jetzt?", "o": ["Der RCD selbst löst aus, mehr nicht.", "Die ganze Anlage ist in Ordnung.", "Der Schutzleiter ist überall durchgängig.", "Der Erder ist gut genug für diesen RCD."], "a": 0, "e": "Erder und Schutzleiter prüft nur die Elektrofachkraft mit dem Installationstester."}]}</script>
+<script src="../assets/test.js"></script>
+</body></html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test LS 3: Rechtzeitige Abschaltung – Schadensfall Vereinsheim · BS1 Bayreuth</title>
+<script src="../assets/frei.js"></script><link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Schadensakte</a><span>Schadensfall Vereinsheim · IET LF 5 · Test 3</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · ENERGIE- UND GEBÄUDETECHNIK</strong><span>Test 3</span></div>
+<h1>Test LS 3: Rechtzeitige Abschaltung</h1>
+<p class="intro">Mach den Test erst nach dem Arbeitsblatt. Beantworte alle Fragen und klicke auf „Prüfen“. Du bekommst sofort eine Rückmeldung mit Erklärung. Ab 80 % ist der Test bestanden. Du kannst ihn beliebig oft wiederholen.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Vorname (für den Ergebnisnachweis): <input id="name" autocomplete="given-name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 5 · Schutz durch Abschaltung · Test 3 · zu LS 3</span><span>046_SM_Test3_26</span></footer>
+</main>
+<script>window.TEST={"id": "046_SM_Test3_26", "ls": 3, "kurz": "Test 3", "weg": false, "fragen": [{"t": "sc", "k": "IA2", "q": "Welcher Teil des LS-Schalters sorgt für die Abschaltung in weniger als 0,1 s?", "o": ["der magnetische Auslöser", "der thermische Auslöser", "der Summenstromwandler", "die Prüftaste"], "a": 0, "e": "Der Bimetall-Auslöser schützt bei Überlast und ist viel langsamer."}, {"t": "num", "k": "IA3", "q": "Wie groß ist der Abschaltstrom I<sub>a</sub> eines LS-Schalters B25?", "u": "A · ganze Zahl", "a": 125, "tol": 1.0, "e": "Typ B: 5 · 25 A = 125 A"}, {"t": "num", "k": "IA3", "q": "Wie groß darf der <b>Messwert</b> Z<sub>S</sub> bei einem B25 höchstens sein? Rechne mit 2/3 · U₀ / I<sub>a</sub>.", "u": "Ω · 2 Nachkommastellen", "a": 1.23, "tol": 0.01, "e": "2/3 · 230 V / 125 A = 1,23 Ω"}, {"t": "num", "k": "IA3", "q": "Leitung 25 m, 1,5 mm² Cu, κ = 56 m/(Ω · mm²), Z<sub>V</sub> = 0,35 Ω. Berechne Z<sub>S</sub>.", "u": "Ω · 2 Nachkommastellen", "a": 0.95, "tol": 0.01, "e": "Z<sub>S</sub> = 0,35 Ω + 2 · 25 / (56 · 1,5) Ω = 0,35 Ω + 0,60 Ω = 0,95 Ω"}, {"t": "sc", "k": "IA3", "q": "An einem Stromkreis mit B25 misst du Z<sub>S</sub> = 1,40 Ω. Wie beurteilst du das?", "o": ["nicht bestanden, der Wert liegt über 2/3 · U₀ / I<sub>a</sub>", "bestanden, er liegt unter U₀ / I<sub>a</sub>", "bestanden, weil er unter 20 Ω liegt", "nicht zu beurteilen ohne RCD"], "a": 0, "e": "Für Messwerte gilt die strengere Grenze 1,23 Ω. 1,84 Ω gilt nur für die Rechnung."}, {"t": "mc", "k": "IA3", "q": "Ein Stromkreis mit C16 besteht die Prüfung nicht. Was kann helfen?", "o": ["LS-Schalter Typ B einsetzen, wenn der Einschaltstrom passt", "größeren Leiterquerschnitt verlegen", "LS-Schalter C20 einsetzen", "Leitung verlängern"], "a": [0, 1], "e": "I<sub>a</sub> kleiner machen oder Z<sub>S</sub> kleiner machen. C20 und eine längere Leitung verschlechtern beides."}, {"t": "sc", "k": "IB3", "q": "Wo misst man Z<sub>S</sub> eines Stromkreises?", "o": ["an der entferntesten Stelle", "direkt am Verteiler", "an einer beliebigen Stelle", "nur am Hausanschluss"], "a": 0, "e": "Dort ist Z<sub>S</sub> am größten. Passt es dort, passt es überall."}]}</script>
+<script src="../assets/test.js"></script>
+</body></html>

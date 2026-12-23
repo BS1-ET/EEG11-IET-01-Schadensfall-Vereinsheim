@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was weißt du schon über Fehlerstromkreise? – Schadensfall Vereinsheim · BS1 Bayreuth</title>
+<script src="../assets/frei.js"></script><link rel="stylesheet" href="../assets/material.css"><link rel="stylesheet" href="../assets/test.css"></head>
+<body>
+<div class="topbar"><a href="../index.html">← Schadensakte</a><span>Schadensfall Vereinsheim · IET LF 5 · Eingangscheck</span><button onclick="window.print()">Drucken / PDF</button></div>
+<main class="blatt">
+<div class="kopf"><strong>BS1 BAYREUTH · ENERGIE- UND GEBÄUDETECHNIK</strong><span>Eingangscheck</span></div>
+<h1>Was weißt du schon über Fehlerstromkreise?</h1>
+<p class="intro">Beantworte alle Fragen ohne Hilfsmittel, nur mit Taschenrechner. Der Check wird nicht benotet. Am Ende bekommst du eine Empfehlung für deinen Weg.</p>
+<p class="intro"><small>Bitte keine persönlichen Daten außer deinem Vornamen eingeben. Alles bleibt nur in deinem Browser.</small></p>
+<div class="namezeile"><label>Dein Vorname (für den Ergebnisnachweis): <input id="name" autocomplete="given-name"></label></div>
+<div id="test"></div>
+<div id="ergebnis" hidden></div>
+<footer class="fuss"><span>LF 5 · Schutz durch Abschaltung · Eingangscheck · zu LS 1</span><span>012_SM_Eingangscheck_26</span></footer>
+</main>
+<script>window.TEST={"id": "012_SM_Eingangscheck_26", "ls": 0, "kurz": "Eingangscheck", "weg": true, "fragen": [{"t": "sc", "k": "IA1", "q": "Ein Außenleiter berührt im Gerät das Metallgehäuse. Wie heißt dieser Fehler?", "o": ["Körperschluss", "Kurzschluss", "Leiterschluss", "Überlast"], "a": 0, "e": "Beim Körperschluss hat ein aktiver Leiter Verbindung zum Gehäuse, dem „Körper“."}, {"t": "sc", "k": "IA1", "q": "Wie hoch darf die Berührungsspannung bei Wechselspannung dauerhaft höchstens sein?", "o": ["50 V", "120 V", "230 V", "12 V"], "a": 0, "e": "U<sub>L</sub> = 50 V AC. 120 V gilt für Gleichspannung."}, {"t": "sc", "k": "IA1", "q": "Ab welchem Strom durch den Körper besteht bei 50 Hz und längerer Einwirkung Gefahr von Herzkammerflimmern?", "o": ["ab ca. 50 mA", "ab ca. 0,5 mA", "ab ca. 5 A", "ab ca. 16 A"], "a": 0, "e": "Schon rund 50 mA reichen bei etwa einer Sekunde Einwirkung."}, {"t": "sc", "k": "IA2", "q": "Was ist die Aufgabe des Schutzleiters PE?", "o": ["Er führt bei einem Fehler den Strom ab, damit die Schutzeinrichtung abschaltet.", "Er führt im Betrieb den Strom zur Quelle zurück.", "Er begrenzt den Strom auf 16 A.", "Er ersetzt den Außenleiter, wenn dieser ausfällt."], "a": 0, "e": "Im normalen Betrieb führt der PE keinen Betriebsstrom."}, {"t": "sc", "k": "IA2", "q": "Was ist die Aufgabe des Neutralleiters N?", "o": ["Er führt den Betriebsstrom zur Quelle zurück.", "Er schützt das Metallgehäuse.", "Er löst den RCD aus.", "Er verbindet das Wasserrohr mit Erde."], "a": 0, "e": "N = Betriebsstrom zurück, PE = Schutz."}, {"t": "num", "k": "IA3", "q": "Durch einen Menschen mit R<sub>K</sub> = 1000 Ω fließen 24 mA. Wie groß ist die Berührungsspannung?", "u": "V · ganze Zahl", "a": 24, "tol": 1.0, "e": "U<sub>B</sub> = I<sub>K</sub> · R<sub>K</sub> = 0,024 A · 1000 Ω = 24 V"}, {"t": "num", "k": "IA3", "q": "Ein Heizlüfter hat 230 V und 1400 W. Wie groß ist sein Widerstand?", "u": "Ω · 1 Nachkommastelle", "a": 37.8, "tol": 0.1, "e": "R = U² / P = (230 V)² / 1400 W = 37,8 Ω"}]}</script>
+<script src="../assets/test.js"></script>
+</body></html>
