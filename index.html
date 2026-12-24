@@ -72,7 +72,7 @@ footer{max-width:1200px;margin:0 auto;padding:0 28px 30px;font-size:13px;color:v
  </div>
  <div class="prog"><small id="progtext"></small><div class="bar"><i id="progbar"></i></div></div>
 </header>
-<div class="lehrer">👩‍🏫 <b>Lehrermodus</b> ist an. Die Klasse sieht diese Mappe noch nicht. Ausschalten mit <code>?L0</code> an der Adresse.</div>
+<div class="lehrer">👩‍🏫 <b>Lehrermodus</b> ist an. Ob die Klasse die Mappe sieht, stellst du auf der Schaltseite ein. Ausschalten mit <code>?L0</code> an der Adresse.</div>
 <div class="buehne"><svg viewBox="0 0 1200 330" aria-hidden="true">
  <rect y="262" width="1200" height="68" fill="#b9cfa6"/>
  <g stroke="#37474f" stroke-width="3" fill="none"><path d="M96 262V96M66 112h60M72 132h48"/><path d="M126 112Q230 150 306 128M120 132Q230 172 306 142"/><path d="M126 112Q560 40 905 150" stroke-dasharray="7 6"/></g>
@@ -104,15 +104,15 @@ const LS=[
  {nr:2,kurz:'Netz',ort:[96,150],titel:'Drei Anlagenteile, drei Netzsysteme?',ustd:3,prod:'Netzskizzen mit Fehlerschleife',phasen:['Informieren','Planen','Durchführen','Schlussfolgern'],
   frage:'Meister Rennert: „Ein Verein, aber drei verschiedene Anlagenteile. Findet heraus, ob der Schutz überall gleich funktioniert.“',
   leit:[['Informieren','Woran erkennst du das Netzsystem?'],['Planen','Welchen Weg nimmt der Fehlerstrom in Küche, Saal und Grillhütte?'],['Durchführen','Was ändert sich am ETS-Board zwischen TN und TT, was bleibt gleich?'],['Schlussfolgern','Warum braucht die Grillhütte einen anderen Schutz als der Saal?']],
-  mat:[['Infoblatt 2','030_SM_Infoblatt2_26',''],['Arbeitsblatt 2','031_SM_Arbeitsblatt2_26','ab']],methode:[['Teamarbeit','teamarbeit']],test:['Test 2','036_SM_Test2_26'],sim:'code',labor:1},
+  mat:[['Infoblatt 2','030_SM_Infoblatt2_26',''],['Arbeitsblatt 2','031_SM_Arbeitsblatt2_26','ab']],methode:[['Teamarbeit','teamarbeit']],test:['Test 2','036_SM_Test2_26'],lernfit:'Thema 3 „Netzsysteme“',sim:'code',labor:1},
  {nr:3,kurz:'Saal, Bühne',ort:[596,212],titel:'Schaltet die Sicherung rechtzeitig ab?',ustd:4,prod:'Nachweis je Stromkreis',phasen:['Informieren','Planen','Durchführen','Entscheiden'],
   frage:'Meister Rennert: „Ich will für jeden Stromkreis schwarz auf weiß sehen, ob er im Fehlerfall rechtzeitig abschaltet.“',
   leit:[['Informieren','Bei welchem Strom löst ein LS-Schalter sicher sofort aus?'],['Planen','Wie groß ist die Schleifenimpedanz?'],['Durchführen','Welcher Stromkreis am ETS-Board hat den versteckten Fehler?'],['Entscheiden','Welche Stromkreise bestehen, und was schlägst du für die anderen vor?']],
-  mat:[['Infoblatt 3','040_SM_Infoblatt3_26',''],['Arbeitsblatt 3','041_SM_Arbeitsblatt3_26','ab']],methode:[['Teamarbeit','teamarbeit'],['Feedback geben','feedback']],test:['Test 3','046_SM_Test3_26'],sim:'zs',labor:1},
+  mat:[['Infoblatt 3','040_SM_Infoblatt3_26',''],['Arbeitsblatt 3','041_SM_Arbeitsblatt3_26','ab']],methode:[['Teamarbeit','teamarbeit'],['Feedback geben','feedback']],test:['Test 3','046_SM_Test3_26'],lernfit:'Thema 4 „Abschaltbedingungen“',sim:'zs',labor:1},
  {nr:4,kurz:'Grillhütte',ort:[985,226],titel:'Ein FI ist doch schon drin?',ustd:3,prod:'Schutzkonzept Grillhütte',phasen:['Informieren','Planen','Durchführen','Entscheiden'],
   frage:'Der Kassierer: „In der Grillhütte sitzt seit 1988 ein FI. Also ist da alles gut.“ Meister Rennert ist anderer Meinung.',
   leit:[['Informieren','Wann löst ein RCD aus und wann nicht?'],['Planen','Passt der RCD zum Erder, auch bei trockenem Boden?'],['Durchführen','Stimmen deine Vorhersagen mit den Messungen am ETS-Board überein?'],['Entscheiden','Wie bleibt die Gefriertruhe an, wenn draußen ein Fehler auftritt?']],
-  mat:[['Infoblatt 4','050_SM_Infoblatt4_26',''],['Arbeitsblatt 4','051_SM_Arbeitsblatt4_26','ab']],methode:[['Teamarbeit','teamarbeit'],['Feedback geben','feedback']],test:['Test 4','056_SM_Test4_26'],sim:'rcd',labor:1},
+  mat:[['Infoblatt 4','050_SM_Infoblatt4_26',''],['Arbeitsblatt 4','051_SM_Arbeitsblatt4_26','ab']],methode:[['Teamarbeit','teamarbeit'],['Feedback geben','feedback']],test:['Test 4','056_SM_Test4_26'],lernfit:'Thema 5 „RCD und Schutzmaßnahmen“',sim:'rcd',labor:1},
  {nr:5,kurz:'Vorstand',ort:[727,190],titel:'Das Gutachten für den Verein',ustd:3,prod:'Gutachten, vertreten im Fachgespräch',phasen:['Planen','Entscheiden','Überprüfen','Schlussfolgern'],
   frage:'Heute sitzt der Vorstand am Tisch. Er will wissen, was passiert ist, was gemacht werden muss und was es kostet.',
   leit:[['Informieren','Welche Befunde sind dringend, welche können warten?'],['Entscheiden','Welche Pakete kann der Verein bezahlen?'],['Überprüfen','Welche Haken im Prüfprotokoll stimmen nicht?'],['Schlussfolgern','Wie überzeugst du Menschen ohne Fachwissen?']],
@@ -122,7 +122,7 @@ function lies(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function setze(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 function erg(id){try{return JSON.parse(lies('sm-test-'+id)||'null')}catch(e){return null}}
 const ok=l=>{const e=erg(l.test[1]);return !!(e&&(l.nr?e.best>=80:true))};
-document.body.classList.toggle('l1',window.LEHRER===true&&!FREI);
+document.body.classList.toggle('l1',window.LEHRER===true);
 let sel=Math.min(5,Math.max(0,parseInt(lies('sm-schritt')||'0',10)||0));
 const waehle=i=>{sel=i;setze('sm-schritt',String(i));zeichne()};
 function nav(){
@@ -143,7 +143,7 @@ function panel(){
  <div class="sp"><div><h3>${l.nr?'Leitfragen':'So startest du'}</h3><ol class="leit">${l.leit.map(([p,t])=>`<li><em>${p}</em>${t}</li>`).join('')}</ol>
  <h3>Material</h3><div class="mat">${l.mat.map(pdf).join('')}${l.nr?pdf(['Hilfekarten','090_SM_Hilfekarten_26','me']):''}${(l.methode||[]).map(([t,a])=>`<a class="me" href="${M}${a}" target="_blank" rel="noopener"><b>Methode</b>${t}</a>`).join('')}${test(l.test,l.nr)}</div>
  ${l.labor?'<div class="warn"><b>Achtung, Netzspannung 230/400 V an den ETS-Boards!</b> Nur in der Schule, nur mit Freigabe der Lehrkraft. Umstecken nur im ausgeschalteten Zustand.</div>':''}</div><div id="sim"></div></div>
- <p class="hinweis">${l.nr?(l.lernfit?`Zum Üben: <a href="https://bs1-et.github.io/EEG11-IET-Lernfit/">Lernfit IET</a>, ${l.lernfit}. `:'')+'Danach: Punktmatrix ausfüllen. Den Test kannst du beliebig oft wiederholen, bestanden ist er ab 80 %.':'Alle Lernsituationen sind offen. Sie bauen aufeinander auf, fang am besten mit LS 1 an.'}</p>`;
+ <p class="hinweis">${l.nr?(l.lernfit?`Zum Üben: <a href="https://bs1-et.github.io/EEG11-IET-Lernfit/">Lernfit IET</a>, ${l.lernfit}, sobald es freigeschaltet ist. `:'')+'Danach: Punktmatrix ausfüllen. Den Test kannst du beliebig oft wiederholen, bestanden ist er ab 80 %.':'Alle Lernsituationen sind offen. Sie bauen aufeinander auf, fang am besten mit LS 1 an.'}</p>`;
  SIM[l.sim](document.getElementById('sim'));
 }
 const komma=(x,n)=>x.toFixed(n).replace('.',',');

@@ -2,7 +2,7 @@
 
 Lernsituationen 1 bis 5 – BS1 Bayreuth, Schuljahr 2026/27.
 
-**Start:** `index.html`. Die Mappe ist gesperrt und nur im Lehrermodus (`?L1`) sichtbar. Freischalten: in `assets/frei.js` `FREI` auf `true` setzen. Danach sind alle Lernsituationen offen. Tests gelten ab 80 % als bestanden.
+**Start:** `index.html`. Die Mappe ist gesperrt und im Lehrermodus (`?L1`) sichtbar. Freigeschaltet wird sie über die Schaltseite. Danach sind alle Lernsituationen offen. Tests gelten ab 80 % als bestanden.
 
 | Ordner | Inhalt |
 |---|---|
